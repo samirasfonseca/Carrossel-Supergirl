@@ -6,7 +6,7 @@ Um projeto de **carrossel de imagens** feito com **HTML, CSS e JavaScript puro**
 
 ## 🔗 Acesse o Projeto Online
 
-[Visualizar Projeto no GitHub Pages](https://samirasfonseca.github.io/Portifolio-Principal/)
+[Visualizar Projeto no GitHub Pages](https://samirasfonseca.github.io/Carrossel-Supergirl/)
 
 ---
 
