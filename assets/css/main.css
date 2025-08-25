@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    background-image: url(../img/cercle\ rose.jpg);
+    background-size: cover;
+    background-repeat: repeat;
+    background-color: #ffc8dd;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  font-size: 1rem;
+  margin: 0;
+  background-color: #ffc8dd;
+}
+
+nav h1 {
+  color: #0c0a3e;
+}
+
+nav h1:hover {
+  border-bottom: #0c0a3e solid 2px;
+}
+
+nav h2 {
+  color: #d90368;
+}
+
+nav h2:hover {
+  border-bottom: #d90368 solid 2px;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+
+.carousel__principal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 1rem;
+  background-color: #ffc8dd;
+  width: 28rem;
+  height: 33rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.973);
+}
+
+.carousel {
+  position: relative;
+  width: 24rem;
+  max-width: 600px;
+  margin: 2rem auto;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 8px 10px rgba(0, 0, 0, 0.973);
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  display: none;
+}
+
+.slide.active {
+  display: block;
+}
+
+.slide img {
+  width: 24rem;
+  height: 30rem;
+  display: block;
+}
+
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #ff0a54;
+  border: #ffc8dd solid 1px;
+  color: #fff;
+  font-size: 1.5rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+@media (max-width: 480px) {
+  .prev, .next {
+    font-size: 1rem;
+    padding: 0.2rem 0.5rem;
+  }
+}
+
+/* 🔹 Para telas menores que 768px */
+@media (max-width: 768px) {
+  .carousel__principal {
+    width: 90%;        /* ocupa quase toda a tela */
+    height: auto;      /* altura proporcional à imagem */
+  }
+
+  .carousel {
+    width: 100%;
+  }
+
+  .slide img {
+    width: 100%;       /* imagem se adapta à largura */
+    height: auto;      /* mantém proporção */
+  }
+
+  .prev, .next {
+    font-size: 1.2rem;  /* reduz tamanho dos botões */
+    padding: 0.3rem 0.6rem;
+  }
+}
